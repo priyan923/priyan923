@@ -2,7 +2,7 @@
 
 <img src="./header.svg" width="100%" alt="Priyanshi Saini" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=420&lines=Mathematics+%26+Computing+%40+IGDTUW;Generative+%26+Agentic+AI;Fintech+and+Cloud+Builder" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=420&lines=Generative+%26+Agentic+AI;Fintech+and+Cloud+Builder" alt="typing intro" />
 
 [LinkedIn](https://linkedin.com/in/priyanshi-saini-b47535380) · [Portfolio](https://priyanshisainipriyanshi6.vercel.app)
 
@@ -10,7 +10,7 @@
 
 ## 👋 About me
 
-B.Tech student in Mathematics and Computing at IGDTUW, Delhi (2025–2029, CGPA 9.46 in Year 1). I build AI, data and fintech tools, with an interest in financial inclusion.
+I build AI and cloud applications, with an interest in fintech and digital safety.
 
 ## 💼 Experience
 
@@ -20,7 +20,7 @@ B.Tech student in Mathematics and Computing at IGDTUW, Delhi (2025–2029, CGPA 
 - Automated data collection with error handling across 2 process units and 23 predicted outcomes
 - Matched 15 of 15 material streams within 0.1% in validation
 
-**Generative & Agentic AI Intern · Sansoftech × IGDTUW** (Jun – Jul 2026)
+**Generative & Agentic AI Intern · Sansoftech** (Jun – Jul 2026)
 
 - Prototyped an AI job-matching system that explains each match
 - Added output checks and up to 3 retries for reliable AI scoring
@@ -31,40 +31,54 @@ B.Tech student in Mathematics and Computing at IGDTUW, Delhi (2025–2029, CGPA 
 
 ## 🛠️ Tech stack
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,react,vite,fastapi,postgres,aws,docker,githubactions,git&perline=6" alt="Python, JavaScript, TypeScript, React, Vite, FastAPI, PostgreSQL, AWS, Docker, GitHub Actions, Git" />
+**Languages**
 
-**AI:** GPT · Groq · agentic workflows · structured output validation
+<img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css" alt="C, C++, Python, JavaScript, HTML, CSS" />
+
+**Cloud and tools**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,vercel" alt="AWS, Docker, Git, GitHub, GitHub Actions, Vercel" />
+
+**AI / ML:** RAG · LangChain · LangGraph · OpenAI · Gemini · Groq · CrewAI · Hugging Face · Sentence-Transformers
+
+**Data and apps:** ChromaDB · SQLite · DynamoDB · Pandas · NumPy · Matplotlib · Streamlit
 
 ## 🚀 Featured projects
 
-### 💸 [EquiLedger AI](https://github.com/priyan923/equiledger-ai)
+### 💸 [EquiLedger AI](https://github.com/priyan923/equiledger-ai) · [Live app](https://equiledger-ai.vercel.app)
 
-A serverless cloud app that turns photographed receipts into organized financial records. Fixed a bug that made dashboard totals understate spending. *JavaScript*
+A serverless expense manager that cuts out manual entry and makes shared bills easy to settle.
+
+- Reads photographed receipts with Gemini and turns them into organized records
+- Tracks a personal wallet and group ledgers on one dashboard
+- Splits a group bill by passing one phone around, so friends install nothing
+- Fixed a bug that made dashboard totals understate spending
+
+**Built with:** HTML, CSS, JavaScript, Python on AWS Lambda, API Gateway, Cognito, DynamoDB, S3, AWS SAM, Gemini
 
 ### 🎯 [AI Career Coach](https://github.com/RitishaSharma386/AI_-CareerCoach)
 
-Sansoftech capstone that matches a profile to job openings, scores each match from 0 to 10 and shows matched and missing skills. *Python*
+A five-person project that reads a resume, finds matching jobs, and writes learning roadmaps and cover letters.
 
-### 🛡️ [Vitt Guard](https://github.com/priyan923/vitt-guard)
+**My part: RAG pipeline and jobs agent**
 
-A local payment API simulator and dashboard with safe retries and request tracking. It moves no real money. *FastAPI, PostgreSQL, React, TypeScript, Docker*
+- Retrieves the top 5 jobs by meaning, using all-MiniLM-L6-v2 embeddings in ChromaDB
+- Caches JSearch API results by role, archiving 60 job descriptions within rate limits
+- Scores each match from 0 to 10 and lists matched and missing skills
 
-### 🤝 [RakshaSootra AI](https://github.com/quantachroma/RakshaSootra-AI)
+**Built with:** Python, LangChain, LangGraph, OpenRouter, ChromaDB, Sentence-Transformers, JSearch API, Streamlit
 
-Team project. *Python*
+### 🛡️ [RakshaSootra AI](https://github.com/quantachroma/RakshaSootra-AI)
 
-## 🏆 Achievements
+A team-built shield against digital scams, with AI agents that check links, messages, payments and investment pitches.
 
-- National Finalist (top 1%), My Bharat Budget Quest 2026, among 1.2M+ participants
-- Top 10 of 95+ teams, AWS Summer Builder Cohort 2026 (Team Lead)
-- Semi-Finalist among 450+ teams, kAIzen GenAI Product Hackathon 2025, XLRI (Team Lead)
-- SheFi Scholar (Cohort 16) · Goldman Sachs APAC Insight Day 2026 · McKinsey Forward 2026
+**My part: Link Shield and Scam Script Checker**
 
-## 🌱 Leadership
+- Link Shield checks URLs for lookalike domains, domain age and fake login pages
+- Scam Script Checker detects threats and impersonation, such as “digital arrest” calls
+- Both run rule checks first, then an LLM check
 
-- **NSSC, IIT Kharagpur, Student Ambassador:** top 10 nationwide, 50+ registrations
-- **Nirvana Society, Event Coordinator:** planning INNERVE, the university tech fest
-- **Bhav Society, Debate Circle:** youth parliament and Asian Parliamentary Debate
+**Built with:** Python, Streamlit, LangGraph, ChromaDB, Sentence-Transformers, SQLite
 
 ## 🌆 My contributions in 3D
 
@@ -90,3 +104,4 @@ Team project. *Python*
 <div align="center">
 <img src="https://raw.githubusercontent.com/priyan923/priyan923/output/snake.svg" width="100%" alt="snake eating contributions" />
 </div>
+
