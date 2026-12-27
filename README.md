@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=420&lines=Generative+%26+Agentic+AI;Fintech+and+Cloud+Builder" alt="typing intro" />
 
-[LinkedIn](https://linkedin.com/in/priyanshi-saini-b47535380) · [Portfolio](https://priyanshisainipriyanshi6.vercel.app)
+[LinkedIn](https://linkedin.com/in/priyanshi-saini-b47535380) 
 
 </div>
 
